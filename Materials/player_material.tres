@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ba0e6tp262gr1"]
+
+[ext_resource type="Texture2D" uid="uid://cd3jjm22a4e7d" path="res://Sprites/Player.png" id="1_f05cp"]
+
+[resource]
+albedo_color = Color(0.9999997, 0.3542965, 0.9976763, 0.5764706)
+metallic = 1.0
+metallic_texture = ExtResource("1_f05cp")
